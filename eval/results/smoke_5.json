@@ -1,0 +1,226 @@
+{
+  "config": {
+    "embed_model": "bge-m3",
+    "gen_model": "qwen3:14b",
+    "judge_model": "gpt-oss:20b",
+    "k": 5,
+    "retrieval_only": false,
+    "corpus_commit": "77717ad9f9e1d4913b428169abb3d8accf725e30",
+    "max_chars": 1200,
+    "min_chars": 300,
+    "n_docs": 34,
+    "n_chunks": 704
+  },
+  "summary": {
+    "retrieval": {
+      "n": 5,
+      "hit@1": {
+        "mean": 0.6,
+        "ci95": [
+          0.2,
+          1.0
+        ]
+      },
+      "hit@3": {
+        "mean": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ]
+      },
+      "hit@5": {
+        "mean": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ]
+      },
+      "recall@1": {
+        "mean": 0.6,
+        "ci95": [
+          0.2,
+          1.0
+        ]
+      },
+      "recall@3": {
+        "mean": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ]
+      },
+      "recall@5": {
+        "mean": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ]
+      },
+      "mrr": {
+        "mean": 0.7,
+        "ci95": [
+          0.3,
+          1.0
+        ]
+      }
+    },
+    "answers": {
+      "false_abstention_rate": {
+        "n": 5,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "correct_abstention_rate": {
+        "n": 0
+      },
+      "cites_gold_chunk_rate": {
+        "n": 5,
+        "mean": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ]
+      },
+      "grounded_rate": {
+        "n": 5,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "judge_errors": 0
+    }
+  },
+  "items": [
+    {
+      "id": "q001",
+      "type": "factual",
+      "gold_ids": [
+        "dns-pod-service#007"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#007",
+        "dns-pod-service#010",
+        "pod-priority-preemption#014",
+        "dns-pod-service#009",
+        "dns-pod-service#008"
+      ],
+      "answer": "The `hostname` field in a Pod spec takes precedence over the Pod's name for determining its hostname [dns-pod-service#007].",
+      "cited_ids": [
+        "dns-pod-service#007"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q013",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#017"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#017",
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#006"
+      ],
+      "answer": "The HorizontalPodAutoscaler binds to a single Deployment when configuring autoscaling for a Deployment [horizontal-pod-autoscale#017].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#017"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q025",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#008"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#008",
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#018",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#010"
+      ],
+      "answer": "Pods with a deletion timestamp set (objects in the process of being shut down / removed) and failed Pods are ignored when considering per-pod resource metrics [horizontal-pod-autoscale#008].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#008"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q037",
+      "type": "factual",
+      "gold_ids": [
+        "persistent-volumes#044"
+      ],
+      "retrieved_ids": [
+        "storage-classes#003",
+        "persistent-volumes#045",
+        "storage-classes#004",
+        "ingress#018",
+        "storage-classes#001"
+      ],
+      "answer": "The annotation used to mark a StorageClass as the default in Kubernetes is `storageclass.kubernetes.io/is-default-class` [storage-classes#003].",
+      "cited_ids": [
+        "storage-classes#003"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q049",
+      "type": "factual",
+      "gold_ids": [
+        "limit-range#001"
+      ],
+      "retrieved_ids": [
+        "limit-range#001",
+        "limit-range#002",
+        "limit-range#007",
+        "limit-range#005",
+        "limit-range#004"
+      ],
+      "answer": "A LimitRange is used to constrain the resource allocations (limits and requests) that can be specified for each applicable object kind (such as Pod or PersistentVolumeClaim) in a namespace [limit-range#001]. It enforces minimum and maximum compute resources usage per Pod or Container, enforces minimum and maximum storage request per PersistentVolumeClaim, enforces a ratio between request and limit for a resource, and sets default request/limit for compute resources [limit-range#002].",
+      "cited_ids": [
+        "limit-range#001",
+        "limit-range#002"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    }
+  ]
+}

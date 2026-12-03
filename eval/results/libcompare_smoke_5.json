@@ -1,0 +1,38 @@
+{
+  "library": "deepeval FaithfulnessMetric",
+  "n": 5,
+  "mean_faithfulness": 1.0,
+  "agreement_with_own_judge": 1.0,
+  "items": [
+    {
+      "id": "q001",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q013",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q025",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q037",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q049",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    }
+  ]
+}

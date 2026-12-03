@@ -1,0 +1,34 @@
+[project]
+name = "rag-local-docs-ollama"
+version = "0.1.0"
+description = "RAG over openly licensed docs with local Ollama models; evaluation-first (retrieval hit rate, MRR, groundedness, judge-vs-human agreement)."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = ["numpy", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+compare = ["deepeval>=4"]
+
+[project.scripts]
+rag = "rag_local_docs.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
