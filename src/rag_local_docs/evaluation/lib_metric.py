@@ -48,13 +48,18 @@ def compare_with_own_judge(
 ) -> dict:
     """Run DeepEval faithfulness on every judged answer; report agreement with our own judge."""
     rows = []
+    skipped: list[dict] = []
     for r in results["items"]:
         if not r.get("judge") or r["judge"]["grounded"] is None:
             continue
         ctx = [chunks[i] for i in r["retrieved_ids"]]
-        lib = deepeval_faithfulness(
-            client, judge_model, questions[r["id"]]["question"], r["answer"], ctx
-        )
+        try:
+            lib = deepeval_faithfulness(
+                client, judge_model, questions[r["id"]]["question"], r["answer"], ctx
+            )
+        except Exception as exc:  # truncated or invalid judge JSON: skip the item, count it
+            skipped.append({"id": r["id"], "error": f"{type(exc).__name__}: {str(exc)[:200]}"})
+            continue
         rows.append(
             {
                 "id": r["id"],
@@ -68,6 +73,8 @@ def compare_with_own_judge(
     return {
         "library": "deepeval FaithfulnessMetric",
         "n": n,
+        "skipped": len(skipped),
+        "skipped_items": skipped,
         "mean_faithfulness": round(sum(x["lib_score"] for x in rows) / n, 4) if n else None,
         "agreement_with_own_judge": round(agree / n, 4) if n else None,
         "items": rows,

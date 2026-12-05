@@ -14,3 +14,4 @@ data/*
 !data/README.md
 HANDOFF.md
 .deepeval/
+eval/golden.before-team-fix.jsonl
