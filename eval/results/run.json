@@ -1,0 +1,1593 @@
+{
+  "config": {
+    "embed_model": "bge-m3",
+    "gen_model": "qwen3:14b",
+    "judge_model": "gpt-oss:20b",
+    "k": 5,
+    "retrieval_only": false,
+    "corpus_commit": "77717ad9f9e1d4913b428169abb3d8accf725e30",
+    "max_chars": 1200,
+    "min_chars": 300,
+    "n_docs": 34,
+    "n_chunks": 704
+  },
+  "summary": {
+    "retrieval": {
+      "n": 54,
+      "hit@1": {
+        "mean": 0.7037,
+        "ci95": [
+          0.5741,
+          0.8148
+        ]
+      },
+      "hit@3": {
+        "mean": 0.9259,
+        "ci95": [
+          0.8333,
+          0.9815
+        ]
+      },
+      "hit@5": {
+        "mean": 0.9444,
+        "ci95": [
+          0.8704,
+          1.0
+        ]
+      },
+      "recall@1": {
+        "mean": 0.6111,
+        "ci95": [
+          0.4907,
+          0.7222
+        ]
+      },
+      "recall@3": {
+        "mean": 0.8611,
+        "ci95": [
+          0.7685,
+          0.9352
+        ]
+      },
+      "recall@5": {
+        "mean": 0.8889,
+        "ci95": [
+          0.8056,
+          0.9537
+        ]
+      },
+      "mrr": {
+        "mean": 0.8123,
+        "ci95": [
+          0.7235,
+          0.8895
+        ]
+      }
+    },
+    "answers": {
+      "false_abstention_rate": {
+        "n": 54,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "correct_abstention_rate": {
+        "n": 6,
+        "mean": 0.8333,
+        "ci95": [
+          0.5,
+          1.0
+        ]
+      },
+      "cites_gold_chunk_rate": {
+        "n": 54,
+        "mean": 0.8889,
+        "ci95": [
+          0.7963,
+          0.963
+        ]
+      },
+      "grounded_rate": {
+        "n": 55,
+        "mean": 0.9636,
+        "ci95": [
+          0.9091,
+          1.0
+        ]
+      },
+      "judge_errors": 0
+    }
+  },
+  "items": [
+    {
+      "id": "q001",
+      "type": "factual",
+      "gold_ids": [
+        "dns-pod-service#007"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#007",
+        "dns-pod-service#010",
+        "pod-priority-preemption#014",
+        "dns-pod-service#009",
+        "dns-pod-service#008"
+      ],
+      "answer": "The `hostname` field in a Pod spec takes precedence over the Pod's name for determining its hostname [dns-pod-service#007].",
+      "cited_ids": [
+        "dns-pod-service#007"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q002",
+      "type": "factual",
+      "gold_ids": [
+        "configmap#008"
+      ],
+      "retrieved_ids": [
+        "configmap#008",
+        "configmap#002",
+        "configmap#004",
+        "configmap#012",
+        "configmap#001"
+      ],
+      "answer": "The field in KubeletConfiguration that controls the cache type for ConfigMap change detection is `configMapAndSecretChangeDetectionStrategy` [configmap#008].",
+      "cited_ids": [
+        "configmap#008"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q003",
+      "type": "factual",
+      "gold_ids": [
+        "endpoint-slices#008"
+      ],
+      "retrieved_ids": [
+        "endpoint-slices#006",
+        "endpoint-slices#002",
+        "endpoint-slices#008",
+        "endpoint-slices#009",
+        "service#014"
+      ],
+      "answer": "The first step in the control plane's logic for managing EndpointSlices is to iterate through existing EndpointSlices, remove endpoints that are no longer desired, and update matching endpoints that have changed [endpoint-slices#008].",
+      "cited_ids": [
+        "endpoint-slices#008"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q004",
+      "type": "factual",
+      "gold_ids": [
+        "taint-and-toleration#003"
+      ],
+      "retrieved_ids": [
+        "taint-and-toleration#003",
+        "taint-and-toleration#015",
+        "horizontal-pod-autoscale#028",
+        "namespaces#003",
+        "taint-and-toleration#009"
+      ],
+      "answer": "The default value for the operator in a Kubernetes toleration is `Equal` [taint-and-toleration#003].",
+      "cited_ids": [
+        "taint-and-toleration#003"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q005",
+      "type": "factual",
+      "gold_ids": [
+        "container-lifecycle-hooks#002"
+      ],
+      "retrieved_ids": [
+        "container-lifecycle-hooks#002",
+        "container-lifecycle-hooks#005",
+        "container-lifecycle-hooks#004",
+        "container-lifecycle-hooks#006",
+        "container-lifecycle-hooks#007"
+      ],
+      "answer": "The name of the hook that is executed immediately after a container is created is `PostStart` [container-lifecycle-hooks#002].",
+      "cited_ids": [
+        "container-lifecycle-hooks#002"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q006",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#001",
+        "storage-classes#001"
+      ],
+      "retrieved_ids": [
+        "storage-classes#002",
+        "persistent-volumes#046",
+        "persistent-volumes#061",
+        "persistent-volumes#004",
+        "persistent-volumes#045"
+      ],
+      "answer": "A PersistentVolume can be provisioned dynamically using a StorageClass when a PersistentVolumeClaim (PVC) requests a specific StorageClass, and the administrator has created and configured that class for dynamic provisioning [persistent-volumes#004]. The PVC must specify the desired StorageClass name, and the cluster must have the `DefaultStorageClass` admission controller enabled for this to work [persistent-volumes#004]. If no specific StorageClass is requested, the PVC can use the default StorageClass configured in the cluster [persistent-volumes#061].",
+      "cited_ids": [
+        "persistent-volumes#004",
+        "persistent-volumes#061"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q007",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#042",
+        "dns-pod-service#004"
+      ],
+      "retrieved_ids": [
+        "service#042",
+        "service#041",
+        "dns-pod-service#004",
+        "service#040",
+        "dns-pod-service#005"
+      ],
+      "answer": "For a headless Service that does not define selectors, the DNS system creates DNS A / AAAA records for all IP addresses of the Service's ready endpoints [service#042]. These records resolve to the set of IPs of all the Pods selected by the Service [dns-pod-service#004].",
+      "cited_ids": [
+        "service#042",
+        "dns-pod-service#004"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": false,
+        "unsupported_claims": [
+          "These records resolve to the set of IPs of all the Pods selected by the Service"
+        ],
+        "error": null
+      }
+    },
+    {
+      "id": "q008",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#002"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#021",
+        "horizontal-pod-autoscale#001",
+        "controller#006",
+        "controller#002"
+      ],
+      "answer": "The horizontal pod autoscaling controller, running within the Kubernetes control plane, periodically adjusts the desired scale of its target based on observed metrics [horizontal-pod-autoscale#002].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#002"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q009",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "nodes#002",
+        "nodes#007",
+        "nodes#010",
+        "pods#022",
+        "nodes#001"
+      ],
+      "answer": "I cannot answer this from the provided documents.",
+      "cited_ids": [],
+      "abstained": true,
+      "cites_gold": false,
+      "judge": null
+    },
+    {
+      "id": "q010",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "volume-snapshots#011",
+        "statefulset#017",
+        "volume-snapshots#002",
+        "volume-snapshots#004",
+        "volume-snapshots#015"
+      ],
+      "answer": "I cannot answer this from the provided documents.",
+      "cited_ids": [],
+      "abstained": true,
+      "cites_gold": false,
+      "judge": null
+    },
+    {
+      "id": "q011",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#033"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#033",
+        "horizontal-pod-autoscale#034",
+        "horizontal-pod-autoscale#007",
+        "horizontal-pod-autoscale#003",
+        "horizontal-pod-autoscale#032"
+      ],
+      "answer": "The `HPAScaleToZero` feature gate controls scaling to zero in HorizontalPodAutoscalers [horizontal-pod-autoscale#033].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#033"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q012",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#008",
+        "horizontal-pod-autoscale#012",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#023",
+        "configmap#004"
+      ],
+      "answer": "I cannot answer this from the provided documents.",
+      "cited_ids": [],
+      "abstained": true,
+      "cites_gold": false,
+      "judge": null
+    },
+    {
+      "id": "q013",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#017"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#017",
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#006"
+      ],
+      "answer": "The HorizontalPodAutoscaler binds to a single Deployment when configuring autoscaling for a Deployment [horizontal-pod-autoscale#017].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#017"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q014",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pods#021",
+        "limit-range#007"
+      ],
+      "retrieved_ids": [
+        "limit-range#007",
+        "limit-range#008",
+        "pods#021",
+        "limit-range#001",
+        "limit-range#005"
+      ],
+      "answer": "A potential consequence of setting CPU limits that are too restrictive in a namespace is that containers or pods may not be created if there is contention for resources [limit-range#007]. Additionally, if a default value for the limit set by LimitRange is less than the request value specified for the container, the final Pod will not be schedulable [limit-range#005].",
+      "cited_ids": [
+        "limit-range#007",
+        "limit-range#005"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q015",
+      "type": "factual",
+      "gold_ids": [
+        "network-policies#020"
+      ],
+      "retrieved_ids": [
+        "network-policies#020",
+        "network-policies#021",
+        "init-containers#013",
+        "init-containers#002",
+        "network-policies#001"
+      ],
+      "answer": "Yes, NetworkPolicies apply to init containers. They apply equally to init containers, sidecar containers, and regular containers [network-policies#020].",
+      "cited_ids": [
+        "network-policies#020"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q016",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pod-priority-preemption#012"
+      ],
+      "retrieved_ids": [
+        "daemonset#007",
+        "daemonset#010",
+        "daemonset#011",
+        "pod-priority-preemption#027",
+        "daemonset#001"
+      ],
+      "answer": "The scheduler may evict existing pods when a DaemonSet pod cannot be scheduled on a node if the new Pod has a higher priority, allowing it to preempt (evict) lower-priority Pods to make room for itself [daemonset#007].",
+      "cited_ids": [
+        "daemonset#007"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q017",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#011",
+        "endpoint-slices#001"
+      ],
+      "retrieved_ids": [
+        "service#011",
+        "endpoint-slices#001",
+        "service#014",
+        "endpoint-slices#010",
+        "endpoint-slices#003"
+      ],
+      "answer": "The endpoint IPs must not be loopback or link-local addresses, and they cannot be the cluster IPs of other Kubernetes Services [service#011]. Additionally, the name of an EndpointSlice object must be a valid DNS subdomain name [endpoint-slices#001]. EndpointSlices support two address types: IPv4 and IPv6, with each EndpointSlice object representing a specific IP address type [endpoint-slices#003].",
+      "cited_ids": [
+        "service#011",
+        "endpoint-slices#001",
+        "endpoint-slices#003"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q018",
+      "type": "factual",
+      "gold_ids": [
+        "nodes#010"
+      ],
+      "retrieved_ids": [
+        "nodes#010",
+        "taint-and-toleration#014",
+        "taint-and-toleration#013",
+        "nodes#012",
+        "nodes#011"
+      ],
+      "answer": "The node controller sets the `Ready` condition to `Unknown` when a node becomes unreachable [nodes#010].",
+      "cited_ids": [
+        "nodes#010"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q019",
+      "type": "factual",
+      "gold_ids": [
+        "init-containers#014"
+      ],
+      "retrieved_ids": [
+        "pod-lifecycle#046",
+        "init-containers#003",
+        "init-containers#014",
+        "init-containers#016",
+        "pod-lifecycle#045"
+      ],
+      "answer": "The `readinessProbe` is prohibited for init containers because init containers cannot define readiness distinct from completion [init-containers#014].",
+      "cited_ids": [
+        "init-containers#014"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q020",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service-accounts#003",
+        "secret#011"
+      ],
+      "retrieved_ids": [
+        "service-accounts#008",
+        "secret#011",
+        "service-accounts#010",
+        "service-accounts#003",
+        "service-accounts#017"
+      ],
+      "answer": "A Pod can obtain a token for the default ServiceAccount in a namespace by either using the TokenRequest API or by mounting the token as a projected volume. If no ServiceAccount is explicitly assigned to the Pod, Kubernetes automatically assigns the default ServiceAccount for that namespace to the Pod [service-accounts#003].",
+      "cited_ids": [
+        "service-accounts#003"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q021",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#024"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#015",
+        "horizontal-pod-autoscale#024",
+        "horizontal-pod-autoscale#022",
+        "horizontal-pod-autoscale#021",
+        "horizontal-pod-autoscale#011"
+      ],
+      "answer": "The `autoscaling/v2` API version allows configuration of separate scale-up and scale-down behaviors [horizontal-pod-autoscale#024].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#024"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q022",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "statefulset#010",
+        "dns-pod-service#013"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#012",
+        "dns-pod-service#013",
+        "dns-pod-service#015",
+        "dns-pod-service#006",
+        "dns-pod-service#014"
+      ],
+      "answer": "If a pod in the default namespace does not explicitly set a `dnsPolicy`, it will use the `\"ClusterFirst\"` policy. Under this policy, any DNS query that does not match the configured cluster domain suffix is forwarded to an upstream nameserver by the DNS server [dns-pod-service#013]. The pod will use the cluster domain suffix for resolving services, which is typically something like `cluster.local` [dns-pod-service#006].",
+      "cited_ids": [
+        "dns-pod-service#013",
+        "dns-pod-service#006"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q023",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#032",
+        "ingress#025"
+      ],
+      "retrieved_ids": [
+        "ingress#025",
+        "ingress#021",
+        "service#032",
+        "ingress#003",
+        "service#004"
+      ],
+      "answer": "The feature gate `MixedProtocolLBService` enables mixed protocol load balancers [service#032]. An Ingress controller applies load balancing policy settings, such as the load balancing algorithm and backend weight scheme, to all Ingress [ingress#025].",
+      "cited_ids": [
+        "service#032",
+        "ingress#025"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q024",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "replicaset#011",
+        "init-containers#007",
+        "replicaset#003",
+        "labels#004",
+        "secret#027"
+      ],
+      "answer": "I cannot answer this from the provided documents.",
+      "cited_ids": [],
+      "abstained": true,
+      "cites_gold": false,
+      "judge": null
+    },
+    {
+      "id": "q025",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#008"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#008",
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#018",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#010"
+      ],
+      "answer": "Pods with a deletion timestamp set (objects in the process of being shut down / removed) and failed Pods are ignored when considering per-pod resource metrics [horizontal-pod-autoscale#008].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#008"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q026",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "statefulset#011",
+        "persistent-volumes#002"
+      ],
+      "retrieved_ids": [
+        "statefulset#029",
+        "statefulset#030",
+        "statefulset#031",
+        "statefulset#002",
+        "statefulset#011"
+      ],
+      "answer": "The user can ensure the PersistentVolume is removed by configuring the `.spec.persistentVolumeClaimRetentionPolicy.whenDeleted` field to `Delete` in the StatefulSet specification. This will cause the PVCs to be deleted after their Pods have been deleted, and the associated PersistentVolumes will also be removed. This requires enabling the `StatefulSetAutoDeletePVC` feature gate on the API server and the controller manager [statefulset#029].",
+      "cited_ids": [
+        "statefulset#029"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q027",
+      "type": "factual",
+      "gold_ids": [
+        "volume-snapshots#008"
+      ],
+      "retrieved_ids": [
+        "volume-snapshots#008",
+        "volume-snapshots#009",
+        "persistent-volumes#010",
+        "persistent-volumes#009",
+        "volume-snapshots#010"
+      ],
+      "answer": "A PersistentVolumeClaim object is removed only after the snapshot is readyToUse or aborted [volume-snapshots#008].",
+      "cited_ids": [
+        "volume-snapshots#008"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q028",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#033",
+        "horizontal-pod-autoscale#003",
+        "pod-lifecycle#044",
+        "horizontal-pod-autoscale#017",
+        "horizontal-pod-autoscale#002"
+      ],
+      "answer": "You can use a VerticalPodAutoscaler to automatically manage Pod resource recommendations and updates [pod-lifecycle#044].",
+      "cited_ids": [
+        "pod-lifecycle#044"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q029",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#001",
+        "secrets-good-practices#003"
+      ],
+      "retrieved_ids": [
+        "secret#001",
+        "secret#035",
+        "secrets-good-practices#003",
+        "secret#024",
+        "secret#026"
+      ],
+      "answer": "A user who can create a Pod in a namespace can read any Secret in that namespace, either directly or indirectly, such as by creating a Deployment [secret#001].",
+      "cited_ids": [
+        "secret#001"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q030",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#045",
+        "dns-pod-service#001"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#002",
+        "service#045",
+        "dns-pod-service#007",
+        "dns-pod-service#006",
+        "dns-pod-service#004"
+      ],
+      "answer": "A pod in the `my-ns` namespace can resolve the service `my-service` by simply querying `my-service` (as the DNS server automatically appends `.my-ns.svc.cluster.local` to the query) [service#045]. Alternatively, it can explicitly query `my-service.my-ns` or `my-service.my-ns.svc.cluster.local` [service#045].",
+      "cited_ids": [
+        "service#045"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q031",
+      "type": "factual",
+      "gold_ids": [
+        "pods#026"
+      ],
+      "retrieved_ids": [
+        "pods#026",
+        "pod-lifecycle#045",
+        "pod-lifecycle#051",
+        "init-containers#013",
+        "pod-lifecycle#047"
+      ],
+      "answer": "The three types of actions a kubelet can invoke to perform a diagnostic on a container are `ExecAction`, `TCPSocketAction`, and `HTTPGetAction` [pods#026].",
+      "cited_ids": [
+        "pods#026"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q032",
+      "type": "factual",
+      "gold_ids": [
+        "statefulset#029"
+      ],
+      "retrieved_ids": [
+        "statefulset#029",
+        "statefulset#030",
+        "statefulset#011",
+        "statefulset#004",
+        "statefulset#031"
+      ],
+      "answer": "The two policies that can be configured for a StatefulSet's `persistentVolumeClaimRetentionPolicy` are `whenDeleted` and `whenScaled` [statefulset#029].",
+      "cited_ids": [
+        "statefulset#029"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q033",
+      "type": "factual",
+      "gold_ids": [
+        "pod-lifecycle#007"
+      ],
+      "retrieved_ids": [
+        "pod-lifecycle#008",
+        "pod-lifecycle#007",
+        "pod-lifecycle#009",
+        "pod-lifecycle#040",
+        "pod-lifecycle#038"
+      ],
+      "answer": "The \"Failed\" phase for a Pod in Kubernetes indicates that all containers in the Pod have terminated, and at least one container has terminated in failure, either by exiting with a non-zero status or being terminated by the system, and is not set for automatic restarting [pod-lifecycle#007].",
+      "cited_ids": [
+        "pod-lifecycle#007"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q034",
+      "type": "factual",
+      "gold_ids": [
+        "namespaces#006"
+      ],
+      "retrieved_ids": [
+        "namespaces#006",
+        "service#045",
+        "dns-pod-service#001",
+        "dns-pod-service#004",
+        "service#020"
+      ],
+      "answer": "The format of the DNS entry created when a Service is created is `<service-name>.<namespace-name>.svc.cluster.local` [namespaces#006].",
+      "cited_ids": [
+        "namespaces#006"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q035",
+      "type": "factual",
+      "gold_ids": [
+        "ingress#018"
+      ],
+      "retrieved_ids": [
+        "ingress#018",
+        "ingress#014",
+        "ingress#005",
+        "ingress#015",
+        "storage-classes#003"
+      ],
+      "answer": "The annotation `ingressclass.kubernetes.io/is-default-class` must be set to `true` on an IngressClass resource to mark it as default for the cluster [ingress#018].",
+      "cited_ids": [
+        "ingress#018"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q036",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "namespaces#003",
+        "service#044",
+        "namespaces#001",
+        "service-accounts#008",
+        "disruptions#004"
+      ],
+      "answer": "I cannot answer this from the provided documents.",
+      "cited_ids": [],
+      "abstained": true,
+      "cites_gold": false,
+      "judge": null
+    },
+    {
+      "id": "q037",
+      "type": "factual",
+      "gold_ids": [
+        "persistent-volumes#044"
+      ],
+      "retrieved_ids": [
+        "storage-classes#003",
+        "persistent-volumes#045",
+        "storage-classes#004",
+        "ingress#018",
+        "storage-classes#001"
+      ],
+      "answer": "The annotation used to mark a StorageClass as the default in Kubernetes is `storageclass.kubernetes.io/is-default-class` [storage-classes#003].",
+      "cited_ids": [
+        "storage-classes#003"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q038",
+      "type": "factual",
+      "gold_ids": [
+        "service-accounts#018"
+      ],
+      "retrieved_ids": [
+        "service-accounts#018",
+        "service-accounts#016",
+        "service-accounts#004",
+        "service-accounts#010",
+        "service-accounts#013"
+      ],
+      "answer": "The Kubernetes project recommends using the TokenReview API for validating service account credentials [service-accounts#018].",
+      "cited_ids": [
+        "service-accounts#018"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q039",
+      "type": "factual",
+      "gold_ids": [
+        "ttlafterfinished#003"
+      ],
+      "retrieved_ids": [
+        "ttlafterfinished#003",
+        "ttlafterfinished#002",
+        "ttlafterfinished#004",
+        "ttlafterfinished#001",
+        "ttlafterfinished#005"
+      ],
+      "answer": "One method to set the TTL field for finished Jobs is to manually set the `.spec.ttlSecondsAfterFinished` field of existing, already finished Jobs, so that they become eligible for cleanup [ttlafterfinished#003].",
+      "cited_ids": [
+        "ttlafterfinished#003"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q040",
+      "type": "factual",
+      "gold_ids": [
+        "disruptions#001"
+      ],
+      "retrieved_ids": [
+        "disruptions#001",
+        "disruptions#002",
+        "disruptions#003",
+        "disruptions#011",
+        "disruptions#013"
+      ],
+      "answer": "An example of an involuntary disruption that is not due to out-of-resources is a hardware failure of the physical machine backing the node [disruptions#001].",
+      "cited_ids": [
+        "disruptions#001"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q041",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#006"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#006",
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#015"
+      ],
+      "answer": "The HorizontalPodAutoscaler controller uses a subresource named `scale` to access workload resources that support scaling [horizontal-pod-autoscale#006].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#006"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q042",
+      "type": "factual",
+      "gold_ids": [
+        "controller#007"
+      ],
+      "retrieved_ids": [
+        "controller#003",
+        "controller#007",
+        "pods#008",
+        "controller#004",
+        "cron-jobs#016"
+      ],
+      "answer": "The Job controller creates Pod objects to run Jobs [controller#003].",
+      "cited_ids": [
+        "controller#003"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q043",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#022",
+        "storage-classes#008"
+      ],
+      "retrieved_ids": [
+        "persistent-volumes#022",
+        "persistent-volumes#023",
+        "persistent-volumes#020",
+        "limit-range#001",
+        "volume-snapshots#015"
+      ],
+      "answer": "The cluster administrator can manually recover the Persistent Volume Claim (PVC) state and cancel the resize requests by marking the PV with a `Retain` reclaim policy, deleting the PVC, deleting the `claimRef` entry from the PV specs, recreating the PVC with a smaller size, and restoring the reclaim policy of the PV [persistent-volumes#022].",
+      "cited_ids": [
+        "persistent-volumes#022"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": false,
+        "unsupported_claims": [
+          "The answer assumes that the recovery steps for expanding a volume also apply to shrinking a volume, but the provided context only describes recovery procedures for expansion failures, not shrinking failures."
+        ],
+        "error": null
+      }
+    },
+    {
+      "id": "q044",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#026"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#026",
+        "horizontal-pod-autoscale#030",
+        "replicaset#015",
+        "horizontal-pod-autoscale#025",
+        "replicaset#016"
+      ],
+      "answer": "When the number of pod replicas falls below 40, the first policy (Pods) is applied, and 4 replicas are reduced at a time [horizontal-pod-autoscale#026].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#026"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q045",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#031",
+        "service-accounts#015"
+      ],
+      "retrieved_ids": [
+        "secret#031",
+        "secret#030",
+        "service-accounts#015",
+        "secret#029",
+        "secret#026"
+      ],
+      "answer": "You can manually create `imagePullSecrets` and reference these from a ServiceAccount. Any Pods created with that ServiceAccount will automatically get their `imagePullSecrets` field set to that of the service account [secret#031].",
+      "cited_ids": [
+        "secret#031"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q046",
+      "type": "factual",
+      "gold_ids": [
+        "secrets-good-practices#007"
+      ],
+      "retrieved_ids": [
+        "secrets-good-practices#008",
+        "secrets-good-practices#007",
+        "secret#001",
+        "secret#034",
+        "configmap#001"
+      ],
+      "answer": "An application should avoid logging the secret data in the clear or transmitting it to an untrusted party [secrets-good-practices#007].",
+      "cited_ids": [
+        "secrets-good-practices#007"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q047",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#021",
+        "labels#003"
+      ],
+      "retrieved_ids": [
+        "labels#003",
+        "secret#022",
+        "secret#020",
+        "secret#021",
+        "secret#019"
+      ],
+      "answer": "The maximum length of a label key name segment is 63 characters [labels#003]. The maximum length of a Secret name is also a valid DNS subdomain name, which is not explicitly defined in terms of character count but must follow DNS subdomain naming rules [secret#021]. Both have similar restrictions in terms of character usage, though the label key name segment has a strict 63-character limit [labels#003].",
+      "cited_ids": [
+        "labels#003",
+        "secret#021"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q048",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pods#018",
+        "daemonset#013"
+      ],
+      "retrieved_ids": [
+        "daemonset#013",
+        "daemonset#018",
+        "daemonset#012",
+        "daemonset#017",
+        "daemonset#007"
+      ],
+      "answer": "The feature that allows a DaemonSet pod to be reachable via the node IP address is using a `hostPort`, so that the pods are reachable via the node IPs [daemonset#013].",
+      "cited_ids": [
+        "daemonset#013"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q049",
+      "type": "factual",
+      "gold_ids": [
+        "limit-range#001"
+      ],
+      "retrieved_ids": [
+        "limit-range#001",
+        "limit-range#002",
+        "limit-range#007",
+        "limit-range#005",
+        "limit-range#004"
+      ],
+      "answer": "A LimitRange is used to constrain the resource allocations (limits and requests) that can be specified for each applicable object kind (such as Pod or PersistentVolumeClaim) in a namespace [limit-range#001]. It enforces minimum and maximum compute resources usage per Pod or Container, enforces minimum and maximum storage request per PersistentVolumeClaim, enforces a ratio between request and limit for a resource, and sets default request/limit for compute resources [limit-range#002].",
+      "cited_ids": [
+        "limit-range#001",
+        "limit-range#002"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q050",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#022"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#022",
+        "horizontal-pod-autoscale#011",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#008"
+      ],
+      "answer": "The HorizontalPodAutoscaler sets the workload to the maximum scale recommended for each metric, provided that this isn't larger than the overall maximum that you configured [horizontal-pod-autoscale#022].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#022"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q051",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#023"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#023",
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#006",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#004"
+      ],
+      "answer": "The HorizontalPodAutoscaler currently supports the `metrics.k8s.io/v1beta1` API for resource metrics [horizontal-pod-autoscale#023].",
+      "cited_ids": [
+        "horizontal-pod-autoscale#023"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q052",
+      "type": "factual",
+      "gold_ids": [
+        "storage-classes#019"
+      ],
+      "retrieved_ids": [
+        "storage-classes#019",
+        "storage-classes#002",
+        "storage-classes#028",
+        "statefulset#011",
+        "storage-classes#003"
+      ],
+      "answer": "The name of the datastore specified in the StorageClass for volume creation is `VSANDatastore` [storage-classes#019].",
+      "cited_ids": [
+        "storage-classes#019"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q053",
+      "type": "factual",
+      "gold_ids": [
+        "pod-priority-preemption#001"
+      ],
+      "retrieved_ids": [
+        "pod-priority-preemption#001",
+        "pod-priority-preemption#027",
+        "pod-priority-preemption#024",
+        "pod-priority-preemption#007",
+        "pod-priority-preemption#026"
+      ],
+      "answer": "An administrator can use ResourceQuota to prevent users from creating pods at high priorities [pod-priority-preemption#001].",
+      "cited_ids": [
+        "pod-priority-preemption#001"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q054",
+      "type": "factual",
+      "gold_ids": [
+        "ephemeral-containers#001"
+      ],
+      "retrieved_ids": [
+        "ephemeral-containers#001",
+        "ephemeral-containers#002",
+        "ephemeral-containers#003",
+        "ephemeral-volumes#002",
+        "ephemeral-containers#004"
+      ],
+      "answer": "The purpose of an ephemeral container is to inspect the state of an existing Pod and run arbitrary commands, typically for troubleshooting purposes [ephemeral-containers#001]. They are not suitable for building applications due to the lack of guarantees for resources or execution [ephemeral-containers#002]. Ephemeral containers are particularly useful when `kubectl exec` is insufficient, such as when dealing with distroless images that lack debugging utilities [ephemeral-containers#003].",
+      "cited_ids": [
+        "ephemeral-containers#001",
+        "ephemeral-containers#002",
+        "ephemeral-containers#003"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q055",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#023",
+        "storage-classes#008"
+      ],
+      "retrieved_ids": [
+        "persistent-volumes#023",
+        "persistent-volumes#021",
+        "persistent-volumes#022",
+        "persistent-volumes#018",
+        "persistent-volumes#002"
+      ],
+      "answer": "No, Kubernetes does not support shrinking a PVC to less than its current size [persistent-volumes#023].",
+      "cited_ids": [
+        "persistent-volumes#023"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q056",
+      "type": "factual",
+      "gold_ids": [
+        "labels#005"
+      ],
+      "retrieved_ids": [
+        "labels#005",
+        "labels#009",
+        "labels#010",
+        "network-policies#009",
+        "service#013"
+      ],
+      "answer": "The two types of selectors supported by the Kubernetes API are _equality-based_ and _set-based_ [labels#005].",
+      "cited_ids": [
+        "labels#005"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q057",
+      "type": "factual",
+      "gold_ids": [
+        "daemonset#001"
+      ],
+      "retrieved_ids": [
+        "daemonset#014",
+        "daemonset#001",
+        "daemonset#016",
+        "daemonset#018",
+        "daemonset#007"
+      ],
+      "answer": "When a DaemonSet is deleted, the Pods it created are cleaned up unless the `--cascade=orphan` flag is specified with `kubectl`, in which case the Pods are left on the nodes [daemonset#014].",
+      "cited_ids": [
+        "daemonset#014"
+      ],
+      "abstained": false,
+      "cites_gold": false,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q058",
+      "type": "factual",
+      "gold_ids": [
+        "finalizers#002"
+      ],
+      "retrieved_ids": [
+        "finalizers#002",
+        "owners-dependents#005",
+        "finalizers#003",
+        "finalizers#005",
+        "finalizers#004"
+      ],
+      "answer": "The API server returns a `202` status code (HTTP \"Accepted\") when a delete request is accepted for a resource with finalizers [finalizers#002].",
+      "cited_ids": [
+        "finalizers#002"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q059",
+      "type": "factual",
+      "gold_ids": [
+        "secret#001"
+      ],
+      "retrieved_ids": [
+        "secrets-good-practices#002",
+        "secret#001",
+        "secrets-good-practices#005",
+        "secret#035",
+        "secret#019"
+      ],
+      "answer": "Kubernetes Secrets are, by default, stored unencrypted in the API server's underlying data store (etcd) [secret#001].",
+      "cited_ids": [
+        "secret#001"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "q060",
+      "type": "factual",
+      "gold_ids": [
+        "owners-dependents#001"
+      ],
+      "retrieved_ids": [
+        "owners-dependents#001",
+        "pods#001",
+        "pods#024",
+        "pods#002",
+        "pods#023"
+      ],
+      "answer": "A ReplicaSet is the owner of a set of Pods [owners-dependents#001].",
+      "cited_ids": [
+        "owners-dependents#001"
+      ],
+      "abstained": false,
+      "cites_gold": true,
+      "judge": {
+        "grounded": true,
+        "unsupported_claims": [],
+        "error": null
+      }
+    }
+  ]
+}

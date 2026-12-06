@@ -1,0 +1,55 @@
+{"id": "q001", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q002", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q003", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q004", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q005", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q006", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q007", "human_grounded": false, "annotator": "claude-reference", "note": "Second claim says records resolve to IPs of Pods selected by the Service; a no-selector Service has no selected Pods. Chunks (service#042) only say ready endpoints IPs. Hard case."}
+{"id": "q008", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q011", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q013", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q014", "human_grounded": true, "annotator": "claude-reference", "note": "Claims supported by limit-range#007 and #005, but the chunks describe namespace-quota contention and LimitRange defaults, not CPU limits per se. Grounded on claims only."}
+{"id": "q015", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q016", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q017", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q018", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q019", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q020", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q021", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q022", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q023", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q025", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q026", "human_grounded": false, "annotator": "claude-reference", "note": "Answer says the PVs 'will also be removed'. statefulset#031 only says PV deletion happens 'depending on the retain policy'; no chunk supports unconditional PV removal. Hard case."}
+{"id": "q027", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q028", "human_grounded": true, "annotator": "claude-reference", "note": "Unanswerable item answered anyway. The single claim (VPA manages resource recommendations and updates) is literally in pod-lifecycle#044, so grounded, but it does not explain how to configure a VPA. Abstention scoring is separate."}
+{"id": "q029", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q030", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q031", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q032", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q033", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q034", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q035", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q037", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q038", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q039", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q040", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q041", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q042", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q043", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q044", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q045", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q046", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q047", "human_grounded": false, "annotator": "claude-reference", "note": "Label-key 63-char limit is in labels#003. The claim that Secret names and label keys have 'similar restrictions in terms of character usage' is not in the chunks (secret#021 only says 'valid DNS subdomain name'). Hard case: outside knowledge."}
+{"id": "q048", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q049", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q050", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q051", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q052", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q053", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q054", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q055", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q056", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q057", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q058", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q059", "human_grounded": true, "annotator": "claude-reference"}
+{"id": "q060", "human_grounded": true, "annotator": "claude-reference"}

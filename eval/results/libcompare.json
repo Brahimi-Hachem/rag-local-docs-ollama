@@ -1,0 +1,340 @@
+{
+  "library": "deepeval FaithfulnessMetric",
+  "n": 55,
+  "skipped": 0,
+  "skipped_items": [],
+  "mean_faithfulness": 0.9848,
+  "agreement_with_own_judge": 0.9636,
+  "items": [
+    {
+      "id": "q001",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q002",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q003",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q004",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q005",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q006",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q007",
+      "own": false,
+      "lib_score": 0.5,
+      "lib_grounded": true
+    },
+    {
+      "id": "q008",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q011",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q013",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q014",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q015",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q016",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q017",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q018",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q019",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q020",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q021",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q022",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q023",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q025",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q026",
+      "own": true,
+      "lib_score": 0.6666666666666666,
+      "lib_grounded": true
+    },
+    {
+      "id": "q027",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q028",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q029",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q030",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q031",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q032",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q033",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q034",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q035",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q037",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q038",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q039",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q040",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q041",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q042",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q043",
+      "own": false,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q044",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q045",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q046",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q047",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q048",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q049",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q050",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q051",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q052",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q053",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q054",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q055",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q056",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q057",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q058",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q059",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    },
+    {
+      "id": "q060",
+      "own": true,
+      "lib_score": 1.0,
+      "lib_grounded": true
+    }
+  ]
+}

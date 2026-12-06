@@ -15,5 +15,5 @@ class Settings:
     gen_model: str = "qwen3:14b"  # candidate: the system being evaluated
     judge_model: str = "gpt-oss:20b"  # must be different from and larger than gen_model
     top_k: int = 5
-    max_chars: int = 1200  # chunk size, tuned once in Phase B
+    max_chars: int = 1200  # chunk size, chosen from 800/1200/1600
     min_chars: int = 300  # do not start a new chunk at a heading below this size

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Brahimi-Hachem/rag-local-docs-ollama/actions/workflows/ci.yml/badge.svg)](https://github.com/Brahimi-Hachem/rag-local-docs-ollama/actions)
 
-Retrieval-augmented question answering over 34 Kubernetes documentation pages with local Ollama models, where **the evaluation is the product**: how often retrieval finds the right source, how often answers stay grounded in it, and how far an LLM judge can be trusted compared with my own labels.
+Retrieval-augmented question answering over 34 Kubernetes documentation pages with local Ollama models, with the focus on evaluation: how often retrieval finds the right source, how often answers stay grounded in it, and how far an LLM judge can be trusted compared with my own labels.
 
 **Status: results from the local run on chunk size 1200 are in the Results section. The groundedness labels used for agreement are reference labels by Claude, not human labels.**
 
@@ -18,7 +18,7 @@ A RAG demo without numbers proves nothing, so I built the evaluation first: a go
 
 ## Approach
 1. **Chunking** (`chunking.py`): heading-aware, max 1200 characters, code blocks kept whole; stable ids such as `pod-lifecycle#007`. 704 chunks at the default size.
-2. **Embeddings + index**: `bge-m3` through Ollama, exact cosine search over a numpy matrix (`index.py`). At 704 vectors an exact flat index is the right tool; it is the same as FAISS `IndexFlatIP`. (FAISS wheels are blocked by Windows App Control on my PC, so I did not use them.)
+2. **Embeddings + index**: `bge-m3` through Ollama, exact cosine search over a numpy matrix (`index.py`). At 704 vectors an exact flat index is the right tool; it is the same as FAISS `IndexFlatIP`. (I did not use FAISS because its wheels would not install on my Windows machine.)
 3. **Answering** (`rag.py`): top-5 chunks go to `qwen3:14b` (the candidate), which must cite chunk ids and abstain if the context lacks the answer. Citations are parsed and checked against the retrieved ids.
 4. **Golden set**: 60 questions with a reference answer and verbatim evidence quotes. Gold chunks are re-derived from the quotes, so labels survive a change of chunk size. 38 factual, 16 multi-chunk, 6 unanswerable. LLM-drafted (`eval/golden_draft.jsonl`), then reviewed by me; the reviewed copy is `eval/golden.jsonl`.
 5. **Metrics** (`evaluation/`):
@@ -83,7 +83,6 @@ I did not try a fix for these in this run.
 Models: `ollama pull bge-m3 qwen3:14b gpt-oss:20b`. Tested on Windows 11, RTX 5060 Ti 16 GB. Tested on a clean clone: yes, 05/12/2026
 
 **CI runs on CPU only and does not call Ollama.** It runs ruff and pytest with a mocked LLM, so it checks the logic (chunking, metrics, kappa, bootstrap, judge rules, citation parsing), not model quality. Model results come from local runs saved in `eval/results/`.
-TODO(CEO): add one visibly failing-then-fixed CI run before publishing.
 
 ## Project structure
 ```
@@ -99,7 +98,7 @@ data/                     raw docs and index (git-ignored)
 - The golden set was LLM-drafted and reviewed by me; the drafting model (`gpt-oss:20b`) is also the judge. Agreement is measured against reference labels by Claude, not human labels, so this bias is not measured independently.
 - Kubernetes is heavily present in LLM training data. A model can answer without the context, so "grounded" is judged against the retrieved chunks, not against truth, and unanswerable questions test whether the model follows the instruction.
 - 60 questions give wide confidence intervals; I report them instead of hiding them.
-- Single embedding model, single chunk size (tuned once in Phase B), no re-ranking, no query rewriting.
+- Single embedding model, single chunk size (chosen from 800, 1200 and 1600), no re-ranking, no query rewriting.
 - Exact numpy search; fine for 704 chunks, not a statement about scale.
 - Judge and generator both run locally at temperature 0 with a fixed seed; Ollama output is not guaranteed bit-identical across versions or GPUs.
 - Labelling showed that some answers add plausible claims the chunks do not contain (q007, q026, q047). The judge can miss these, and its agreement with the reference labels is only indicative (see Results).
@@ -107,10 +106,10 @@ data/                     raw docs and index (git-ignored)
 - Gold chunks are derived from evidence quotes, so changing chunk size can change which items are scored (q011).
 
 ## Next steps
-Phase B: CEO verifies the golden set, tunes chunk size once, labels groundedness, then final numbers and failure analysis. Possible later: hybrid BM25 + dense retrieval, a re-ranker.
+Possible later: human groundedness labels to replace the reference labels, hybrid BM25 + dense retrieval, a re-ranker.
 
 ## Licence
 Code: MIT (see LICENSE). Data: Kubernetes documentation, CC BY 4.0 (see Data), not redistributed in this repo.
 
 ## Built with AI assistance
-Built with AI assistance for scaffolding and review; data choices, labelling, analysis and write-up are mine.
+Built with AI assistance for scaffolding and review; data choices, analysis and write-up are mine. The groundedness reference labels are by Claude, not human (see Results).

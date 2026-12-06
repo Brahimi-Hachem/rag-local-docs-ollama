@@ -15,3 +15,5 @@ data/*
 HANDOFF.md
 .deepeval/
 eval/golden.before-team-fix.jsonl
+eval/results/labelling_sheet.md
+eval/label.html

@@ -1,0 +1,911 @@
+{
+  "config": {
+    "embed_model": "bge-m3",
+    "gen_model": "qwen3:14b",
+    "judge_model": "gpt-oss:20b",
+    "k": 5,
+    "retrieval_only": true,
+    "corpus_commit": "77717ad9f9e1d4913b428169abb3d8accf725e30",
+    "max_chars": 1600,
+    "min_chars": 300,
+    "n_docs": 34,
+    "n_chunks": 586
+  },
+  "summary": {
+    "retrieval": {
+      "n": 53,
+      "hit@1": {
+        "mean": 0.6792,
+        "ci95": [
+          0.5472,
+          0.8113
+        ]
+      },
+      "hit@3": {
+        "mean": 0.8491,
+        "ci95": [
+          0.7358,
+          0.9434
+        ]
+      },
+      "hit@5": {
+        "mean": 0.8868,
+        "ci95": [
+          0.7925,
+          0.9623
+        ]
+      },
+      "recall@1": {
+        "mean": 0.566,
+        "ci95": [
+          0.4434,
+          0.6792
+        ]
+      },
+      "recall@3": {
+        "mean": 0.7736,
+        "ci95": [
+          0.6698,
+          0.8679
+        ]
+      },
+      "recall@5": {
+        "mean": 0.8019,
+        "ci95": [
+          0.7075,
+          0.8868
+        ]
+      },
+      "mrr": {
+        "mean": 0.7601,
+        "ci95": [
+          0.6588,
+          0.8553
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "q001",
+      "type": "factual",
+      "gold_ids": [
+        "dns-pod-service#007"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#007",
+        "dns-pod-service#008",
+        "dns-pod-service#009",
+        "pod-priority-preemption#012",
+        "dns-pod-service#012"
+      ]
+    },
+    {
+      "id": "q002",
+      "type": "factual",
+      "gold_ids": [
+        "configmap#007"
+      ],
+      "retrieved_ids": [
+        "configmap#007",
+        "configmap#002",
+        "configmap#010",
+        "configmap#003",
+        "configmap#001"
+      ]
+    },
+    {
+      "id": "q003",
+      "type": "factual",
+      "gold_ids": [
+        "endpoint-slices#007"
+      ],
+      "retrieved_ids": [
+        "endpoint-slices#005",
+        "endpoint-slices#007",
+        "endpoint-slices#001",
+        "service#010",
+        "endpoint-slices#010"
+      ]
+    },
+    {
+      "id": "q004",
+      "type": "factual",
+      "gold_ids": [
+        "taint-and-toleration#002"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#023",
+        "namespaces#003",
+        "taint-and-toleration#003",
+        "limit-range#001",
+        "taint-and-toleration#002"
+      ]
+    },
+    {
+      "id": "q005",
+      "type": "factual",
+      "gold_ids": [
+        "container-lifecycle-hooks#002"
+      ],
+      "retrieved_ids": [
+        "container-lifecycle-hooks#002",
+        "container-lifecycle-hooks#004",
+        "container-lifecycle-hooks#003",
+        "container-lifecycle-hooks#005",
+        "container-lifecycle-hooks#006"
+      ]
+    },
+    {
+      "id": "q006",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#001",
+        "storage-classes#001"
+      ],
+      "retrieved_ids": [
+        "storage-classes#002",
+        "persistent-volumes#054",
+        "persistent-volumes#041",
+        "persistent-volumes#004",
+        "statefulset#010"
+      ]
+    },
+    {
+      "id": "q007",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#034",
+        "dns-pod-service#004"
+      ],
+      "retrieved_ids": [
+        "service#034",
+        "dns-pod-service#004",
+        "service#033",
+        "dns-pod-service#005",
+        "statefulset#009"
+      ]
+    },
+    {
+      "id": "q008",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#002"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#001",
+        "horizontal-pod-autoscale#017",
+        "controller#005",
+        "controller#002",
+        "statefulset#016"
+      ]
+    },
+    {
+      "id": "q009",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "nodes#002",
+        "nodes#006",
+        "nodes#008",
+        "nodes#005",
+        "pods#020"
+      ]
+    },
+    {
+      "id": "q010",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "volume-snapshots#009",
+        "volume-snapshots#004",
+        "statefulset#015",
+        "volume-snapshots#012",
+        "volume-snapshots#013"
+      ]
+    },
+    {
+      "id": "q011",
+      "type": "factual",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#027",
+        "horizontal-pod-autoscale#005",
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#026",
+        "horizontal-pod-autoscale#001"
+      ]
+    },
+    {
+      "id": "q012",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#009",
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#003",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#017"
+      ]
+    },
+    {
+      "id": "q013",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#013"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#001",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#013",
+        "horizontal-pod-autoscale#015",
+        "horizontal-pod-autoscale#002"
+      ]
+    },
+    {
+      "id": "q014",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pods#019",
+        "limit-range#004"
+      ],
+      "retrieved_ids": [
+        "limit-range#004",
+        "limit-range#001",
+        "pods#019",
+        "limit-range#002",
+        "limit-range#003"
+      ]
+    },
+    {
+      "id": "q015",
+      "type": "factual",
+      "gold_ids": [
+        "network-policies#017"
+      ],
+      "retrieved_ids": [
+        "network-policies#017",
+        "network-policies#018",
+        "init-containers#002",
+        "init-containers#010",
+        "network-policies#005"
+      ]
+    },
+    {
+      "id": "q016",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pod-priority-preemption#010"
+      ],
+      "retrieved_ids": [
+        "daemonset#007",
+        "daemonset#009",
+        "daemonset#010",
+        "pod-priority-preemption#022",
+        "daemonset#001"
+      ]
+    },
+    {
+      "id": "q017",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#008",
+        "endpoint-slices#001"
+      ],
+      "retrieved_ids": [
+        "endpoint-slices#001",
+        "service#008",
+        "service#010",
+        "endpoint-slices#009",
+        "endpoint-slices#002"
+      ]
+    },
+    {
+      "id": "q018",
+      "type": "factual",
+      "gold_ids": [
+        "nodes#008"
+      ],
+      "retrieved_ids": [
+        "nodes#008",
+        "taint-and-toleration#010",
+        "nodes#010",
+        "taint-and-toleration#011",
+        "nodes#009"
+      ]
+    },
+    {
+      "id": "q019",
+      "type": "factual",
+      "gold_ids": [
+        "init-containers#011"
+      ],
+      "retrieved_ids": [
+        "init-containers#011",
+        "pod-lifecycle#037",
+        "init-containers#003",
+        "init-containers#013",
+        "pod-lifecycle#036"
+      ]
+    },
+    {
+      "id": "q020",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service-accounts#003",
+        "secret#011"
+      ],
+      "retrieved_ids": [
+        "service-accounts#008",
+        "service-accounts#010",
+        "service-accounts#003",
+        "secret#009",
+        "service-accounts#009"
+      ]
+    },
+    {
+      "id": "q021",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#024"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#020",
+        "horizontal-pod-autoscale#011",
+        "horizontal-pod-autoscale#018",
+        "horizontal-pod-autoscale#017",
+        "horizontal-pod-autoscale#004"
+      ]
+    },
+    {
+      "id": "q022",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "statefulset#009",
+        "dns-pod-service#010"
+      ],
+      "retrieved_ids": [
+        "dns-pod-service#010",
+        "dns-pod-service#012",
+        "dns-pod-service#006",
+        "dns-pod-service#002",
+        "dns-pod-service#015"
+      ]
+    },
+    {
+      "id": "q023",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#026",
+        "ingress#023"
+      ],
+      "retrieved_ids": [
+        "ingress#023",
+        "service#026",
+        "ingress#003",
+        "ingress#020",
+        "service#029"
+      ]
+    },
+    {
+      "id": "q024",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "replicaset#010",
+        "init-containers#006",
+        "replicaset#003",
+        "replicaset#007",
+        "secrets-good-practices#007"
+      ]
+    },
+    {
+      "id": "q025",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#005"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#015",
+        "horizontal-pod-autoscale#014",
+        "horizontal-pod-autoscale#003",
+        "horizontal-pod-autoscale#006",
+        "horizontal-pod-autoscale#007"
+      ]
+    },
+    {
+      "id": "q026",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "statefulset#010",
+        "persistent-volumes#001"
+      ],
+      "retrieved_ids": [
+        "statefulset#027",
+        "statefulset#026",
+        "statefulset#002",
+        "statefulset#010",
+        "statefulset#020"
+      ]
+    },
+    {
+      "id": "q027",
+      "type": "factual",
+      "gold_ids": [
+        "volume-snapshots#006"
+      ],
+      "retrieved_ids": [
+        "volume-snapshots#006",
+        "volume-snapshots#007",
+        "persistent-volumes#010",
+        "volume-snapshots#005",
+        "persistent-volumes#009"
+      ]
+    },
+    {
+      "id": "q028",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#001",
+        "pod-lifecycle#035",
+        "horizontal-pod-autoscale#020",
+        "horizontal-pod-autoscale#008",
+        "horizontal-pod-autoscale#013"
+      ]
+    },
+    {
+      "id": "q029",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#001",
+        "secrets-good-practices#002"
+      ],
+      "retrieved_ids": [
+        "secret#001",
+        "secret#020",
+        "secret#022",
+        "secret#030",
+        "secret#031"
+      ]
+    },
+    {
+      "id": "q030",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "service#036",
+        "dns-pod-service#001"
+      ],
+      "retrieved_ids": [
+        "service#036",
+        "dns-pod-service#002",
+        "dns-pod-service#007",
+        "dns-pod-service#006",
+        "dns-pod-service#004"
+      ]
+    },
+    {
+      "id": "q031",
+      "type": "factual",
+      "gold_ids": [
+        "pods#023"
+      ],
+      "retrieved_ids": [
+        "pod-lifecycle#036",
+        "pods#023",
+        "pod-lifecycle#042",
+        "pod-lifecycle#007",
+        "init-containers#010"
+      ]
+    },
+    {
+      "id": "q032",
+      "type": "factual",
+      "gold_ids": [
+        "statefulset#026"
+      ],
+      "retrieved_ids": [
+        "statefulset#026",
+        "statefulset#027",
+        "statefulset#010",
+        "statefulset#004",
+        "statefulset#002"
+      ]
+    },
+    {
+      "id": "q033",
+      "type": "factual",
+      "gold_ids": [
+        "pod-lifecycle#005"
+      ],
+      "retrieved_ids": [
+        "pod-lifecycle#006",
+        "pod-lifecycle#005",
+        "pod-lifecycle#003",
+        "pod-lifecycle#030",
+        "pod-lifecycle#032"
+      ]
+    },
+    {
+      "id": "q034",
+      "type": "factual",
+      "gold_ids": [
+        "namespaces#006"
+      ],
+      "retrieved_ids": [
+        "namespaces#006",
+        "dns-pod-service#001",
+        "dns-pod-service#004",
+        "service#036",
+        "service#031"
+      ]
+    },
+    {
+      "id": "q035",
+      "type": "factual",
+      "gold_ids": [
+        "ingress#018"
+      ],
+      "retrieved_ids": [
+        "ingress#018",
+        "ingress#015",
+        "ingress#005",
+        "storage-classes#003",
+        "persistent-volumes#040"
+      ]
+    },
+    {
+      "id": "q036",
+      "type": "unanswerable",
+      "gold_ids": [],
+      "retrieved_ids": [
+        "namespaces#003",
+        "disruptions#004",
+        "service#035",
+        "namespaces#001",
+        "service-accounts#008"
+      ]
+    },
+    {
+      "id": "q037",
+      "type": "factual",
+      "gold_ids": [
+        "persistent-volumes#040"
+      ],
+      "retrieved_ids": [
+        "storage-classes#003",
+        "persistent-volumes#041",
+        "persistent-volumes#040",
+        "ingress#018",
+        "storage-classes#001"
+      ]
+    },
+    {
+      "id": "q038",
+      "type": "factual",
+      "gold_ids": [
+        "service-accounts#014"
+      ],
+      "retrieved_ids": [
+        "service-accounts#014",
+        "service-accounts#013",
+        "service-accounts#004",
+        "service-accounts#010",
+        "secret#009"
+      ]
+    },
+    {
+      "id": "q039",
+      "type": "factual",
+      "gold_ids": [
+        "ttlafterfinished#003"
+      ],
+      "retrieved_ids": [
+        "ttlafterfinished#003",
+        "ttlafterfinished#002",
+        "ttlafterfinished#004",
+        "ttlafterfinished#001",
+        "ttlafterfinished#005"
+      ]
+    },
+    {
+      "id": "q040",
+      "type": "factual",
+      "gold_ids": [
+        "disruptions#001"
+      ],
+      "retrieved_ids": [
+        "disruptions#001",
+        "disruptions#002",
+        "disruptions#003",
+        "disruptions#009",
+        "disruptions#004"
+      ]
+    },
+    {
+      "id": "q041",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#004"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#001",
+        "horizontal-pod-autoscale#015",
+        "horizontal-pod-autoscale#011",
+        "horizontal-pod-autoscale#002"
+      ]
+    },
+    {
+      "id": "q042",
+      "type": "factual",
+      "gold_ids": [
+        "controller#006"
+      ],
+      "retrieved_ids": [
+        "controller#003",
+        "controller#006",
+        "pods#007",
+        "cron-jobs#014",
+        "cron-jobs#012"
+      ]
+    },
+    {
+      "id": "q043",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#020",
+        "storage-classes#008"
+      ],
+      "retrieved_ids": [
+        "persistent-volumes#020",
+        "persistent-volumes#021",
+        "limit-range#001",
+        "persistent-volumes#018",
+        "volume-snapshots#012"
+      ]
+    },
+    {
+      "id": "q044",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#021"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#021",
+        "statefulset#028",
+        "replicaset#014",
+        "replicaset#015",
+        "replicaset#010"
+      ]
+    },
+    {
+      "id": "q045",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#027",
+        "service-accounts#012"
+      ],
+      "retrieved_ids": [
+        "secret#027",
+        "secret#026",
+        "secret#022",
+        "secret#025",
+        "secret#001"
+      ]
+    },
+    {
+      "id": "q046",
+      "type": "factual",
+      "gold_ids": [
+        "secrets-good-practices#006"
+      ],
+      "retrieved_ids": [
+        "secret#001",
+        "secrets-good-practices#007",
+        "secrets-good-practices#006",
+        "secret#030",
+        "secrets-good-practices#002"
+      ]
+    },
+    {
+      "id": "q047",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "secret#017",
+        "labels#003"
+      ],
+      "retrieved_ids": [
+        "labels#003",
+        "secret#018",
+        "secret#017",
+        "secret#016",
+        "secret#030"
+      ]
+    },
+    {
+      "id": "q048",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "pods#017",
+        "daemonset#011"
+      ],
+      "retrieved_ids": [
+        "daemonset#011",
+        "daemonset#016",
+        "daemonset#007",
+        "daemonset#010",
+        "daemonset#015"
+      ]
+    },
+    {
+      "id": "q049",
+      "type": "factual",
+      "gold_ids": [
+        "limit-range#001"
+      ],
+      "retrieved_ids": [
+        "limit-range#001",
+        "limit-range#004",
+        "limit-range#002",
+        "limit-range#003",
+        "network-policies#014"
+      ]
+    },
+    {
+      "id": "q050",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#018"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#018",
+        "horizontal-pod-autoscale#003",
+        "horizontal-pod-autoscale#002",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#005"
+      ]
+    },
+    {
+      "id": "q051",
+      "type": "factual",
+      "gold_ids": [
+        "horizontal-pod-autoscale#019"
+      ],
+      "retrieved_ids": [
+        "horizontal-pod-autoscale#019",
+        "horizontal-pod-autoscale#004",
+        "horizontal-pod-autoscale#015",
+        "horizontal-pod-autoscale#003",
+        "horizontal-pod-autoscale#011"
+      ]
+    },
+    {
+      "id": "q052",
+      "type": "factual",
+      "gold_ids": [
+        "storage-classes#017"
+      ],
+      "retrieved_ids": [
+        "storage-classes#002",
+        "statefulset#010",
+        "persistent-volumes#041",
+        "storage-classes#003",
+        "storage-classes#023"
+      ]
+    },
+    {
+      "id": "q053",
+      "type": "factual",
+      "gold_ids": [
+        "pod-priority-preemption#001"
+      ],
+      "retrieved_ids": [
+        "pod-priority-preemption#001",
+        "pod-priority-preemption#022",
+        "pod-priority-preemption#020",
+        "pod-priority-preemption#019",
+        "disruptions#004"
+      ]
+    },
+    {
+      "id": "q054",
+      "type": "factual",
+      "gold_ids": [
+        "ephemeral-containers#001"
+      ],
+      "retrieved_ids": [
+        "ephemeral-containers#001",
+        "ephemeral-containers#002",
+        "ephemeral-containers#003",
+        "ephemeral-volumes#002",
+        "ephemeral-containers#004"
+      ]
+    },
+    {
+      "id": "q055",
+      "type": "multi-chunk",
+      "gold_ids": [
+        "persistent-volumes#021",
+        "storage-classes#008"
+      ],
+      "retrieved_ids": [
+        "persistent-volumes#021",
+        "persistent-volumes#019",
+        "persistent-volumes#020",
+        "persistent-volumes#017",
+        "persistent-volumes#002"
+      ]
+    },
+    {
+      "id": "q056",
+      "type": "factual",
+      "gold_ids": [
+        "labels#004"
+      ],
+      "retrieved_ids": [
+        "labels#004",
+        "labels#007",
+        "labels#008",
+        "network-policies#006",
+        "service#009"
+      ]
+    },
+    {
+      "id": "q057",
+      "type": "factual",
+      "gold_ids": [
+        "daemonset#001"
+      ],
+      "retrieved_ids": [
+        "daemonset#012",
+        "daemonset#001",
+        "daemonset#014",
+        "daemonset#016",
+        "daemonset#007"
+      ]
+    },
+    {
+      "id": "q058",
+      "type": "factual",
+      "gold_ids": [
+        "finalizers#002"
+      ],
+      "retrieved_ids": [
+        "finalizers#002",
+        "owners-dependents#004",
+        "finalizers#003",
+        "persistent-volumes#015",
+        "finalizers#001"
+      ]
+    },
+    {
+      "id": "q059",
+      "type": "factual",
+      "gold_ids": [
+        "secret#001"
+      ],
+      "retrieved_ids": [
+        "secret#001",
+        "secrets-good-practices#002",
+        "secrets-good-practices#004",
+        "secret#002",
+        "secret#011"
+      ]
+    },
+    {
+      "id": "q060",
+      "type": "factual",
+      "gold_ids": [
+        "owners-dependents#001"
+      ],
+      "retrieved_ids": [
+        "owners-dependents#001",
+        "pods#001",
+        "pods#021",
+        "pods#002",
+        "pod-lifecycle#003"
+      ]
+    }
+  ]
+}

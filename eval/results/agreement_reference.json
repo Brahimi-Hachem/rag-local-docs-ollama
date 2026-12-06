@@ -1,0 +1,24 @@
+{
+  "n": 55,
+  "kappa": 0.3726,
+  "kappa_ci95": [
+    -0.0456,
+    1.0
+  ],
+  "raw_agreement": 0.9455,
+  "raw_agreement_ci95": [
+    0.8909,
+    1.0
+  ],
+  "confusion": {
+    "human_grounded_judge_grounded": 51,
+    "human_grounded_judge_not": 1,
+    "human_not_judge_grounded": 2,
+    "human_not_judge_not": 1
+  },
+  "disagreements": [
+    "q026",
+    "q043",
+    "q047"
+  ]
+}
